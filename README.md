@@ -3,7 +3,7 @@
 ### 🛠 Learning
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,html,css,git,github,vscode" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,c,rust,git,github,vscode,neovim" />
 </div>
 <br>
 
